@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+lightgbm>=4.3
+pandas>=2.1
+numpy>=1.26
+pydantic>=2.6
+httpx>=0.27
+pytest>=8.0

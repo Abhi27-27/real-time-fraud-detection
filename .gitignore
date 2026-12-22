@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Data (download from Kaggle, see README)
+training/data/
+parity/events.jsonl
+parity/expected.csv
+
+# Python
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.wtest
+
+# Earlier notebook versions and old step notes (summarised in docs/WORKLOG.md)
+training/fraud_brain*.ipynb
+STEP3_README.md
+RUN_WITH_DOCKER.md
+simulator/package-lock.json

@@ -1,0 +1,12 @@
+experiment,behaviour,freq,V cols,tuned,n_features,val ROC-AUC,val PR-AUC,val recall@1%FPR,more customer,fraud history,retrain full
+v2: behaviour + frequency,True,True,False,False,73,0.8715,0.4156,0.3484,,,
++ V columns,True,True,True,False,412,0.8748,0.4118,0.3474,,,
+v2: behaviour + frequency,True,True,False,False,73,0.9366,0.659,0.5759,,,
+fixed: + V columns,True,True,True,False,412,0.9406,0.6878,0.605,,,
+v3: + more customer features,True,True,True,False,418,0.9352,0.6864,0.6026,True,False,False
+v3: + fraud history,True,True,True,False,415,0.9522,0.7381,0.6633,False,True,False
+"v3: fraud history, 60-day delay",True,True,True,False,415,0.9467,0.7171,0.639,False,True,False
+"v3: fraud history, 60-day delay",True,True,True,True,415,0.9484,0.7419,0.6686,False,True,False
+v3: final (retrain full),True,True,True,True,415,0.9484,0.7419,0.6686,False,True,True
+v3: final (retrain full),True,True,True,False,415,0.9484,0.7419,0.6686,False,True,True
+v3: final (retrain full),True,True,True,False,415,0.9484,0.7419,0.6686,False,True,True

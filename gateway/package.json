@@ -1,0 +1,27 @@
+{
+  "name": "fraud-gateway",
+  "version": "1.0.0",
+  "description": "Reads payments from Kafka, computes live customer features in Redis, asks the model service, stores decisions in Postgres",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "parity": "tsx scripts/parity.ts",
+    "reset": "tsx scripts/reset.ts",
+    "report": "tsx scripts/report.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.4.1",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
