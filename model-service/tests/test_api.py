@@ -118,7 +118,7 @@ def _latency(client, path, samples, n):
 
 
 def test_latency_report(client, samples):
-    """Not a pass/fail check: prints p50/p95 latency for your README."""
+    """Not a pass/fail check: prints p50/p95 latency for the README."""
     p50, p95 = _latency(client, "/score/transaction", samples, 500)
     print(f"\nDecision (/score/transaction), 500 calls: p50={p50:.1f} ms, p95={p95:.1f} ms")
     p50, p95 = _latency(client, "/explain", samples, 20)

@@ -22,7 +22,7 @@ export function pyFloatStr(x: number): string {
 }
 
 /**
- * NumPy's rounding: halves go to the nearest EVEN number (2.5 -> 2, 3.5 -> 4).
+ * NumPy's rounding: halves go to the nearest even number (2.5 -> 2, 3.5 -> 4).
  * JavaScript's Math.round always rounds halves up.
  */
 export function roundHalfEven(y: number): number {

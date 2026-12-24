@@ -2,7 +2,7 @@
  * The live features: the same "facts about this payment" the notebook computed in Step 4,
  * but worked out one payment at a time from a small per-customer memory (CardState).
  *
- * This file is PURE: no Kafka, Redis or network. Given (memory before, payment) it returns
+ * This file is pure: no Kafka, Redis or network. Given (memory before, payment) it returns
  * (features, memory after). That makes it easy to test against the notebook (scripts/parity.ts).
  *
  * Notebook step  ->  feature(s)

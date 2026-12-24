@@ -1,5 +1,5 @@
 /**
- * What happens to ONE message from Kafka. index.ts calls this for every message.
+ * What happens to one message from Kafka. index.ts calls this for every message.
  *
  * Payment:
  *   1. card_id (customer fingerprint)          5. save the decision in Postgres
@@ -10,7 +10,7 @@
  *   look up which customer the payment belonged to (Postgres), save the label, add 1 to their known frauds.
  *
  * Kafka may deliver a message twice (after a crash or restart). Every step is safe to repeat:
- * the memory is saved LAST and remembers the last payment it included, and Postgres ignores a second
+ * the memory is saved last and remembers the last payment it included, and Postgres ignores a second
  * insert of the same transaction. So a repeated message never double-counts.
  */
 import type { Artifacts } from "./artifacts.js";

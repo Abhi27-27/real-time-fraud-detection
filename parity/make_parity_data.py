@@ -117,7 +117,7 @@ def main():
     idt = pd.read_csv(args.data_dir / "train_identity.csv", usecols=["TransactionID", "DeviceInfo"])
     raw = txn.merge(idt, on="TransactionID", how="left")
 
-    # Features exactly like the notebook: on ALL payments (that is what the frequency tables were built from)
+    # Features exactly like the notebook: on all payments (that is what the frequency tables were built from)
     feats = notebook_features(raw.copy(), delay_days).set_index("TransactionID")
 
     # Stream order exactly like the simulator
